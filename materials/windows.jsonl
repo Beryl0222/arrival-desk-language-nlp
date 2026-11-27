@@ -1,0 +1,4 @@
+{"id":"P","name":"支付协助","name_en":"Payment desk","info":["办理人","设备使用权","身份核验"]}
+{"id":"S","name":"手机服务","name_en":"Mobile desk","info":["办理人","设备使用权","身份核验"]}
+{"id":"C","name":"现金兑换","name_en":"Currency desk","info":["办理人","币别"]}
+{"id":"I","name":"咨询服务","name_en":"Information desk","info":["办理人","需复核事项"]}

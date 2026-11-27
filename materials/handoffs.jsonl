@@ -1,0 +1,3 @@
+{"id":"h1","request":"r1","time":"2026-11-26T10:30","state":"draft","source":["p1","p1e","c1","c1e"],"note":"现金询价可走，明的开通另行确认。"}
+{"id":"h2","request":"r2","time":"2026-11-26T10:50","state":"sent","source":["p1","s1"],"note":"本人支付协助和哥哥的办卡已分别回复。"}
+{"id":"h3","request":"r3","time":"2026-11-26T11:00","state":"draft","source":["p1","s1","c1"],"note":"仍待语言校对及各窗口核对。"}
